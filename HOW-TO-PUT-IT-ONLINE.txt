@@ -1,0 +1,35 @@
+ZAZA HAIR SALON WEBSITE: HOW TO PUT IT ONLINE
+=============================================
+
+WHAT'S IN THIS FOLDER
+- index.html ............ the website
+- images/ ............... your 56 photos (same file names, made smaller so the site loads fast)
+- videos/ ............... your 11 videos (same file names)
+- videos/posters/ ....... a still picture shown before each video plays
+- robots.txt, sitemap.xml  help Google read the site
+
+Keep everything together in this folder. If you move or rename a photo,
+it will stop showing on the website.
+
+TO TEST IT ON YOUR COMPUTER
+Double-click index.html. (The map only shows when you're online.)
+
+TO PUT IT ONLINE
+1. Buy a domain, e.g. zazahairsalon.co.za (from Afrihost, Domains.co.za, Hostinger etc.).
+2. Upload the WHOLE folder's contents to your hosting (into "public_html"),
+   or drag the folder onto https://app.netlify.com/drop for free hosting.
+3. Open index.html, robots.txt and sitemap.xml in Notepad and replace
+   YOUR-DOMAIN.co.za with your real domain. Save and upload again.
+
+TO SHOW UP ON GOOGLE
+1. Create a free Google Business Profile: https://business.google.com
+   Use: Zaza Hair Salon · Shop 8, Bester Brown Building, 10 Paul Kruger Street,
+   Nelspruit · 072 804 1300 · category "Hair salon". Add the website link and photos.
+   This is what puts you on Google Maps and "hair salon near me" searches.
+2. Add the site to Google Search Console: https://search.google.com/search-console
+   and submit https://YOUR-DOMAIN.co.za/sitemap.xml
+3. Ask happy clients to leave Google reviews. Reviews help you rank higher.
+
+TO CHANGE PRICES LATER
+Open index.html in Notepad, press Ctrl+F, search for the old price (e.g. R350),
+change it, save and upload again.
